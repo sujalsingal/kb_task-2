@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Brew — Coffee, made simple</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="logo" href="#">DAILY BREW<span>®</span></a><nav><a href="#story">Our story</a><a href="#details">Details</a><a href="#reviews">Reviews</a></nav><button class="bag" id="bag">Bag <b id="bag-count">0</b></button></header>
+<main>
+<div id="promo" class="promo" hidden></div>
+<section class="hero">
+ <div class="hero-copy"><p class="kicker" id="category"></p><h1 id="name">Loading product…</h1><p id="description" class="intro"></p>
+ <div class="price-line"><strong id="price"></strong><del id="mrp"></del><span id="save"></span></div><p class="pack" id="pack"></p>
+ <button class="add" id="add">Add to bag <span>↗</span></button><p id="cart-message" class="micro" role="status">Small-batch coffee. Big everyday energy.</p></div>
+ <div class="hero-art" role="img" aria-label="Illustration of a Daily Brew coffee bottle"><div class="sun"></div><div class="cup"><div class="cup-lid"></div><div class="cup-label">DAILY<br><b>BREW</b><small id="art-flavour">COLD COFFEE</small></div></div><div class="art-stamp">BREWED<br>SLOWLY<br>★ DAILY</div></div>
+</section>
+<section id="story" class="story"><p class="kicker">THE DAILY BREW DIFFERENCE</p><h2>Good coffee should fit<br>into real life.</h2><div class="benefits" id="benefits"></div></section>
+<section id="details" class="details"><div><p class="kicker">IN THE BOTTLE</p><h2>Know what<br>you're sipping.</h2></div><div class="detail-copy"><h3>Ingredients</h3><p id="ingredients"></p><h3>Make it yours</h3><p id="serving"></p></div></section>
+<section class="faq"><p class="kicker">GOOD TO KNOW</p><h2>Questions, answered.</h2><div id="faqs" class="faq-list"></div></section>
+<section id="reviews" class="reviews"><div><p class="kicker">KIND WORDS</p><h2>Don't just take<br>our word for it.</h2></div><div id="review-list" class="review-list"></div></section>
+</main><footer><span class="logo">DAILY BREW®</span><span>Made for your everyday coffee ritual.</span></footer>
+</body></html>

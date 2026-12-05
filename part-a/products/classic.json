@@ -1,0 +1,53 @@
+{
+  "name": "Classic Cold Brew",
+  "category": "THE ORIGINAL / 200 ML × 6",
+  "shortLabel": "CLASSIC COLD BREW",
+  "description": "A clean, smooth cold brew made for the everyday. Slow-steeped coffee brings a mellow finish to your morning, afternoon break or late study session.",
+  "price": 540,
+  "mrp": 600,
+  "pack": "Six 200 ml bottles · Serve chilled",
+  "benefits": [
+    {
+      "title": "Slow brewed",
+      "description": "Coffee steeped patiently for a smooth, balanced flavour."
+    },
+    {
+      "title": "Ready when you are",
+      "description": "No equipment or preparation needed. Just chill, open and pour."
+    },
+    {
+      "title": "Made for your routine",
+      "description": "A handy six-pack for your fridge, desk or weekend plans."
+    }
+  ],
+  "ingredients": "Water, coffee extract. Product formulation and allergen information should be confirmed against the final approved label before commercial use.",
+  "serving": "Chill well, shake gently and pour over ice. Add milk or your preferred sweetener to make it your own.",
+  "faqs": [
+    {
+      "question": "How should I store it?",
+      "answer": "Keep refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "One 200 ml bottle contains approximately 150 mg caffeine."
+    },
+    {
+      "question": "Do I need to dilute it?",
+      "answer": "No. It is ready to drink, although you can add water or milk to taste."
+    },
+    {
+      "question": "Can I drink it during pregnancy?",
+      "answer": "For pregnancy or other health-related questions, consult your healthcare professional."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Mira P. · Customer",
+      "comment": "Really easy to keep in the fridge for busy mornings."
+    },
+    {
+      "name": "Karan D. · Customer",
+      "comment": "Smooth, chilled and simple. Exactly what I wanted."
+    }
+  ]
+}

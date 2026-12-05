@@ -1,0 +1,53 @@
+{
+  "name": "Hazelnut Cold Brew",
+  "category": "A LITTLE TWIST / 200 ML × 6",
+  "shortLabel": "HAZELNUT COLD BREW",
+  "description": "Your cold coffee routine, with a gentle hazelnut-inspired note. Smooth, refreshing and ready for the moments that need a little something extra.",
+  "price": 570,
+  "mrp": 630,
+  "pack": "Six 200 ml bottles · Serve chilled",
+  "benefits": [
+    {
+      "title": "A flavourful twist",
+      "description": "A gentle hazelnut-inspired profile for a different kind of coffee break."
+    },
+    {
+      "title": "No prep required",
+      "description": "Open, pour over ice and enjoy without brewing equipment."
+    },
+    {
+      "title": "Easy to share",
+      "description": "Six convenient bottles for home, work or on-the-go plans."
+    }
+  ],
+  "ingredients": "Water, coffee extract, hazelnut flavouring. Confirm final ingredients and allergen declarations against the approved product label.",
+  "serving": "Refrigerate before serving. Pour over ice; add milk for a creamier drink.",
+  "faqs": [
+    {
+      "question": "How should I store it?",
+      "answer": "Keep refrigerated and follow the storage instructions on the product label."
+    },
+    {
+      "question": "Is it ready to drink?",
+      "answer": "Yes. Chill, open and pour. Dilution is optional."
+    },
+    {
+      "question": "Can I add milk?",
+      "answer": "Yes. It can be enjoyed black or with milk."
+    },
+    {
+      "question": "Does it contain allergens?",
+      "answer": "Check the final approved label for complete allergen information before consuming."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Anaya R. · Customer",
+      "comment": "The hazelnut note makes this a fun afternoon drink."
+    },
+    {
+      "name": "Dev S. · Customer",
+      "comment": "Love having a ready-to-drink option in the fridge."
+    }
+  ]
+}
